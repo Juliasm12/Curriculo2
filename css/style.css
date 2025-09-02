@@ -1,0 +1,194 @@
+/* Instrução 3 */
+* {
+    margin: 0;
+    padding: 0;
+    /* Faz com que o tamanho total dos elementos inclua o padding e a borda, evitando alterações indesejadas na largura e altura.*/
+    box-sizing: border-box;
+}
+
+
+/* Instrução 4 */
+
+body {
+    font-family:'Times New Roman', Times, serif; /* Fonte */
+    line-height: 1.6; /* Espaçamento  vertical entre linhas */
+    color: #333; /* Cor do texto */
+    background-color: #f4f4f4; /* Cor do fundo */
+    padding: 20px; /* Espaçamento interno */
+}
+
+
+/* Instrução 5 */
+/*
+<main> - conteúdo principal.
+<article> - um conteúdo independente (ex: currículo, post de blog).
+<section> - divide o conteúdo em partes menores.
+*/
+.container {
+    max-width: 800px; /* Largura máxima */
+  /*
+  margin-top 0; margin-right: auto; margin-bottom: 0; margin-left: auto
+  auto - o navegador calcula automaticamente um valor proporcional
+  centralizado na horizontal. 
+  */
+    margin: 0 auto; /* Centraliza */
+    background-color: white; /* Fundo branco */
+    box-shadow: 0 0 20px rgba(0,0,0,0.1); /* Sombra suave */
+    border-radius: 10px; /* Cantos arredondados */
+}
+
+
+/* Instrução 6 */
+/* Gradiente - cria um fundo estilizado.
+Flex - organiza os elementos lado a lado.
+Gap - dá espaçamento.
+*/
+#main-header {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color:white;
+    padding: 30px;
+    display: flex; /* Organiza em linha ou em colunas; o padrão é organizar em linha.*/
+    align-items: center; /* Centraliza (alinha) verticalmente */
+    gap: 30px; /* Espaço entre itens */
+}
+
+
+/* Instrução 7 */
+/* Título principal em destaque. */
+
+#main-header h1 {
+    /* em = unidade de medida relativa */
+    font-size: 2.5em; /* Tamanho da fonte */
+    margin-bottom: 10px; /* Espaço entre as linhas*/
+    font-weight: 300; /* Negrito */
+}
+
+
+/* Instrução 8 */
+/* Deixa a imagem do avatar com mais destaque. */
+
+img {
+    border-radius: 10px; /* Foto arredondada */
+    border: 4px solid rgba(255,255,255,0.3); /* Borda */
+}
+
+
+/* Instrução 9 */
+/* Estilização das informações */
+
+address {
+    font-style: normal; /* estilo da fonte do texto */
+}
+address p {
+    margin-bottom: 8px; /* Espaço entre as linhas*/
+    font-size: 1.1em; /* Unidade relativa - se adapta ao tamanho da tela */
+}
+
+
+/* Instrução 10 */
+/* Área do conteúdo principal. */
+
+article {
+    padding: 40px; /* Espaçamento interno */
+}
+
+
+/* Instrução 11 */
+
+h2 {
+    font-size: 1.8em; /* Tamanho maior para destacar */
+    color: #444; /* Cor cinza escura para contraste */
+    margin-bottom: 30px; /* Espaço abaixo do título */
+    text-align: center; /* Posição do título */
+    font-weight: 300; /* Deixa em negrito */
+}
+
+
+/* Instrução 12 */
+/* O seletor descendente (ex.: ol li) pega todos os elementos 
+que estão dentro de outro, mesmo que estejam em 
+vários níveis. Já o seletor de filho direto (ex.: ol > li) pega só 
+os elementos que estão logo abaixo do pai, sem outros no meio.*/
+
+ol > li {
+/* não tem como formatar com a numeração atual da lista, então vamos remover a numeração padrão e criar um novo contador*/
+    list-style: none; /* Remove numeração padrão */
+    counter-increment: section-counter; /* Cria um novo contador*/
+    margin-bottom: 30px;
+    position: relative; /* posiciona o número */
+    padding: 25px; /* Espaço interno */
+    background-color: #fafafa; /* Fundo cinza*/
+    border-radius: 8px; /* Bordas arredondadas */
+    border-left: 5px solid #667eea; /* Linha colorida na lateral */
+}
+
+
+/* Instrução 13 */
+/* Numeração personalizada. */
+
+ol > li::before {
+    content: counter(section-counter); /* Mostra número com estilo personalizado */
+    position: absolute; /* absolute: só funciona se o "pai" for relativo; posiciona o número */
+    left: -15px; /* Coloca o número à esquerda do item */
+    top: -15px; /* Ajusta a altura do número */
+    background: #667eea; /* Fundo roxo */
+    color: #fff; /* Texto branco */
+    width: 35px;
+    height: 35px; /* Cria um círculo */
+    border-radius: 50%; /* Bordas arredondadas */
+    display: flex; /* Organiza em linha */
+    align-items: center; /* Alinha verticalmente */
+    justify-content: center; /* Centraliza o número dentro do círculo */
+    font-weight: bold; /* Deixa em negrito */
+    font-size: 1.2em; /* Tamanho da numeração */
+}
+
+
+/* Instrução 14 */
+
+section {
+    background-color: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    padding: 20px; /* Espaço interno */
+    margin: 20px 0; /* Espaço acima e abaixo */
+    border-radius: 10px; /* Bordas arredondadas */
+    box-shadow: 0 0 10px rgba(0,0,0,0.05); /* Sombra leve */
+}
+
+
+/* Instrução 15 */
+
+a {
+    color: #667eea; /* Cor padrão do link */
+    text-decoration: none; /* Remove o sublinhado padrão */
+    border-bottom: 1px solid #667eea; /* Cria linha fina personalizada abaixo do link */
+}
+
+
+/* Instrução 16 */
+
+a:hover {
+    color: #764ba2; /* Muda a cor para dar feedback ao usuário */
+    border-bottom-style: dashed; /* Linha inferior muda para tracejada */
+}
+
+
+/* Instrução 17 */
+
+.titulo-formacao {
+    font-size: 1.2rem; /* Tamanho médio de destaque */
+    font-weight: bold; /* Texto em negrito */
+    color: #333; /* Cinza escuro */
+    margin-bottom: 10px; /* Espaço abaixo do título */
+    transition: all 0.3s ease; /* Cria uma animação suave para hover */
+    cursor: pointer; /* Muda o cursor para "mãozinha", indicando clique */
+}
+
+
+/* Instrução 18 */
+
+.titulo-formacao:hover {
+    color: #667eea; /* Muda a cor para roxo */
+    transform: scale(1.05); /* Aumenta levemente o tamanho (zoom) */
+    text-shadow: 1px 1px 5px rgba(0,0,0,0.2); /* Cria sombra no texto.*/
+}
+
